@@ -1,0 +1,96 @@
+{
+  "trained_at": "2026-12-16T18:24:03",
+  "data": "C:\\Users\\ADMIN\\.gemini\\antigravity\\scratch\\smart-cart-guard\\data\\synthetic_sessions.csv",
+  "n_rows": 8000,
+  "n_features": 18,
+  "dropped_features": [
+    "device",
+    "session_duration_min",
+    "is_weekend",
+    "purchase_freq_30d",
+    "low_stock_alert"
+  ],
+  "best_model": "XGBoost",
+  "results": {
+    "LogisticRegression": {
+      "cv_f1": 0.8128639712988918,
+      "best_params": {
+        "clf__C": 0.14445251022763064
+      },
+      "test": {
+        "accuracy": 0.820625,
+        "precision": 0.8133669609079445,
+        "recall": 0.8227040816326531,
+        "f1": 0.818008877615726,
+        "roc_auc": 0.897138542917167,
+        "confusion_matrix": [
+          [
+            668,
+            148
+          ],
+          [
+            139,
+            645
+          ]
+        ]
+      }
+    },
+    "RandomForest": {
+      "cv_f1": 0.8242921240901062,
+      "best_params": {
+        "clf__max_depth": 18,
+        "clf__max_features": "log2",
+        "clf__min_samples_leaf": 1,
+        "clf__n_estimators": 247
+      },
+      "test": {
+        "accuracy": 0.833125,
+        "precision": 0.8284625158831004,
+        "recall": 0.8316326530612245,
+        "f1": 0.83004455760662,
+        "roc_auc": 0.9038865546218487,
+        "confusion_matrix": [
+          [
+            681,
+            135
+          ],
+          [
+            132,
+            652
+          ]
+        ]
+      }
+    },
+    "XGBoost": {
+      "cv_f1": 0.8474449653059544,
+      "best_params": {
+        "clf__colsample_bytree": 0.7616352855007174,
+        "clf__gamma": 0.3933692563579372,
+        "clf__learning_rate": 0.04214483166031527,
+        "clf__max_depth": 3,
+        "clf__min_child_weight": 1,
+        "clf__n_estimators": 373,
+        "clf__reg_alpha": 0.047596980867137324,
+        "clf__reg_lambda": 1.2230336899557779,
+        "clf__subsample": 0.950425581684802
+      },
+      "test": {
+        "accuracy": 0.855,
+        "precision": 0.850253807106599,
+        "recall": 0.8545918367346939,
+        "f1": 0.8524173027989822,
+        "roc_auc": 0.9194177671068428,
+        "confusion_matrix": [
+          [
+            698,
+            118
+          ],
+          [
+            114,
+            670
+          ]
+        ]
+      }
+    }
+  }
+}
